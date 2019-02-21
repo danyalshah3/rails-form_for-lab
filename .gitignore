@@ -39,3 +39,5 @@ bower.json
 
 # Ignore Byebug command history file.
 .byebug_history
+config.bat
+node_modules
